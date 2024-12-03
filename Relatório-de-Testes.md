@@ -17,3 +17,4 @@ Dados Válidos | Sim | Não | Não
 Dados Inválidos | Não | Sim | Sim
 Dados Insuficientes | Não | Não | Sim
 Pós-Condição | Confirmar filiação | Informar dados inválidos | Informar dados obrigatórios insuficientes
+
