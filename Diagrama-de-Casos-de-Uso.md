@@ -19,7 +19,7 @@
 | **Caso de Uso**                | E2 - Localizar Aluno                              |
 |--------------------------------|---------------------------------------------------|
 | **Descrição**                  | Realiza a pesquisa de alunos já cadastrados no sistema. |
-| **Ator(es)**                   | Primário: Administrador                           |
+| **Ator(es)**                   | Administrador                           |
 | **Prioridade**                 | Alta                                              |
 | **Risco**                      | Baixo                                             |
 | **Pré-condições / Suposições** | 1. Alunos já estão cadastrados no sistema.<br>2. O administrador conhece o aluno que será localizado e possui algumas informações sobre ele.<br>3. O sistema está inicializado e na tela principal. |
@@ -28,6 +28,20 @@
 | **Fluxo Alternativo**          | 4.a Nenhum aluno correspondente foi encontrado.<br>4.a.1 O Sistema notifica que nenhum aluno foi localizado com os critérios informados.<br>4.a.2 Retorna para o passo 2. |
 | **Pós-condições**              | O Sistema exibe os dados do aluno solicitado ou a lista de possíveis resultados. |
 | **Requisitos não-funcionais relacionados** | E1-1. Desempenho.                                |
+
+| **Caso de Uso**                | E3 - Atualizar Aluno                    |
+|--------------------------------|---------------------------------------------------|
+| **Descrição**                  | Realiza a atualização das informações pessoais de um aluno previamente registrado no sistema. |
+| **Ator(es)**                   | Administrador Aluno, Professor |
+| **Prioridade**                 | Alta                                              |
+| **Risco**                      | Baixo                                             |
+| **Pré-condições / Suposições** | 1. O Administrador conhece o número de identificação do Aluno na Federação ou possui outros dados que permitam localizá-lo no sistema.<br>2. O sistema está ativo na tela inicial. |
+| **Gatilho**                    | Mudanças nas informações do Aluno são comunicadas ao Administrador pelo Professor ou pelo próprio Aluno. |
+| **Fluxo de Eventos**           | 1. O Administrador escolhe a funcionalidade "Editar Aluno" no sistema.<br>2. O Sistema exibe a tela de edição de informações do aluno.<br>3. O Administrador fornece o número de identificação do Aluno que deseja atualizar.<br>4. O Sistema exibe as informações atuais do Aluno.<br>5. O Administrador insere as novas informações do Aluno.<br>6. O Administrador confirma a ação clicando em "Salvar Alterações".<br>7. O Sistema finaliza a atualização dos dados do Aluno. |
+| **Fluxo Alternativo**          | 3.a O Administrador não possui o número de identificação do Aluno.<br>3.a.1 O Administrador seleciona a funcionalidade "Localizar Aluno".<br>3.a.2 O Sistema apresenta a interface de busca.<br>3.a.3 O Administrador insere as informações conhecidas sobre o Aluno.<br>3.a.4 O Administrador confirma a pesquisa selecionando "Buscar".<br>3.a.5 O Sistema apresenta uma lista de alunos que correspondem às informações fornecidas.<br>3.a.6 O Administrador seleciona o Aluno desejado.<br>6.a Dados inconsistentes foram fornecidos.<br>6.a.1 O Sistema notifica que os dados fornecidos são inválidos e solicita correção.<br>6.a.2 Retorna para o passo 5.<br>6.b Informações obrigatórias estão ausentes.<br>6.b.1 O Sistema informa a ausência de dados obrigatórios e solicita seu preenchimento.<br>6.b.2 Retorna para o passo 5. |
+| **Pós-condições**              | O Sistema armazena as informações atualizadas do Aluno com sucesso. |
+| **Requisitos não-funcionais relacionados** | E1-1. Facilidade de Uso<br>E1-2. Confiabilidade. |
+
 
 
 
