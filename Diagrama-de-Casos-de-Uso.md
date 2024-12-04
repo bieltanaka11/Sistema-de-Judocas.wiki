@@ -59,18 +59,54 @@
 
 
 
-| **Caso de Uso**                       |E5 - Buscar Professor                                                                                           |
-|--------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Descrição**                  | Pesquisa por professores cadastrados no sistema.                                                        |
-| **Atores**                     | Administrador                                                                             |
-| **Prioridade**                 | Alta                                                                                                    |
-| **Risco**                      | Baixo                                                                                                   |
-| **Pré-condições / Suposições** | 1. Já existem professores cadastrados no sistema.<br>2. O administrador já sabe qual professor vai buscar e algumas informações sobre ele.<br>3. O administrador está com o sistema iniciado na tela principal. |
-| **Trigger**                    | O administrador necessita dos dados de um professor; atualização de informações do professor.           |
-| **Fluxo de Eventos**           | 1. O administrador seleciona a opção "Pesquisar Professor" no sistema.<br>2. O sistema exibe a tela de busca de professores.<br>3. O administrador fornece ao sistema os dados que ele já sabe sobre o professor.<br>4. O administrador seleciona a opção "Buscar".<br>5. De acordo com os dados fornecidos pelo administrador, o sistema retorna uma lista de possíveis professores que o administrador estava procurando. |
-| **Fluxo Alternativo**          | **4.a. O sistema não encontra nenhum professor com os dados informados:**<br>4.a.1 O sistema informa que nenhum professor foi encontrado com os dados fornecidos.<br>4.a.2 Retorna para o passo 2. |
-| **Pós-condições**              | O administrador obteve os dados desejados sobre o professor ou confirmou que ele não está cadastrado.   |
-| **Requisitos Não-Funcionais**  | **E1-1**: Performance                                                                                   |
+| **Caso de Uso**          | E5 - Localizar Professor                                                                 |
+|---------------------------|------------------------------------------------------------------------------------------|
+| **Descrição**            | Permite localizar professores previamente registrados no sistema.                        |
+| **Atores**               | Administrador                                                                            |
+| **Prioridade**           | Alta                                                                                    |
+| **Risco**                | Baixo                                                                                   |
+| **Pré-condições / Suposições** | 1. O sistema possui professores já cadastrados.<br>2. O administrador possui informações básicas sobre o professor que deseja localizar.<br>3. O administrador iniciou o sistema na tela inicial. |
+| **Trigger**              | O administrador precisa consultar ou atualizar informações de um professor.              |
+| **Fluxo de Eventos**     | 1. O administrador seleciona a funcionalidade “Buscar Professor” no sistema.<br>2. O sistema exibe a interface de busca de professores.<br>3. O administrador insere informações conhecidas sobre o professor.<br>4. O administrador confirma a pesquisa selecionando a opção "Buscar".<br>5. O sistema apresenta uma lista de professores que atendem aos critérios fornecidos. |
+| **Fluxo Alternativo**    | 4.a. Nenhum professor é encontrado com as informações fornecidas:<br>4.a.1 O sistema notifica que nenhum resultado foi encontrado.<br>4.a.2 Retorna para o passo 2 para ajustar a pesquisa. |
+| **Pós-condições**        | O administrador localiza as informações desejadas sobre o professor ou verifica que ele não está registrado. |
+| **Requisitos Não-Funcionais** | E1-1: Desempenho                                                                    |
+                                                                            |
+
+## E9 – Atualizar Instituição
+
+| **Caso de Uso**                  | E9 – Atualizar Instituição                                                                 |
+|-----------------------------------|-------------------------------------------------------------------------------------------|
+| **Descrição**                     | Permite a atualização dos dados de uma Instituição já registrada no sistema.              |
+| **Ator(es)**                      | Administrador                                                                   |
+| **Prioridade**                    | Alta                                                                                      |
+| **Risco**                         | Baixo                                                                                     |
+| **Pré-condições / Suposições**    | 1. O Administrador deve estar logado no sistema e com acesso à tela inicial.              |
+| **Trigger**                       | Notificação de mudanças ou necessidade de atualização dos dados da Instituição.           |
+| **Fluxo de Eventos**             | 1. O Administrador seleciona a opção “Atualizar Instituição” no sistema.                  |
+|                                   | 2. O sistema apresenta a tela de atualização de instituições.                             |
+|                                   | 3. O Administrador insere o número de registro da Instituição que deseja atualizar.       |
+|                                   | 4. O sistema exibe os dados atuais da Instituição.                                        |
+|                                   | 5. O Administrador preenche os campos com os novos dados da Instituição.                  |
+|                                   | 6. O Administrador confirma a atualização ao selecionar a opção “Salvar Alterações”.      |
+|                                   | 7. O sistema valida as informações e confirma a atualização com uma mensagem de sucesso.  |
+| **Fluxos Alternativos**          | 3.a O Administrador não possui o número de registro da Instituição:                        |
+|                                   | 3.a.1 O Administrador seleciona a opção “Procurar Instituição”.                            |
+|                                   | 3.a.2 O sistema apresenta a tela de busca.                                               |
+|                                   | 3.a.3 O Administrador fornece informações conhecidas sobre a Instituição.                 |
+|                                   | 3.a.4 O Administrador seleciona a opção “Buscar”.                                          |
+|                                   | 3.a.5 O sistema retorna uma lista de Instituições correspondentes aos dados fornecidos.  |
+|                                   | 3.a.6 O Administrador escolhe a Instituição desejada para continuar a atualização.         |
+|                                   | 6.a Dados fornecidos são inválidos:                                                       |
+|                                   | 6.a.1 O sistema informa que há dados inválidos e solicita correções.                      |
+|                                   | 6.a.2 Retorna ao passo 5 para que o Administrador corrija os dados.                       |
+|                                   | 6.b Dados obrigatórios não foram preenchidos:                                             |
+|                                   | 6.b.1 O sistema informa que campos obrigatórios estão ausentes e solicita que sejam preenchidos. |
+|                                   | 6.b.2 Retorna ao passo 5 para que o Administrador forneça os dados necessários.           |
+| **Pós-condições**                 | Os dados da Instituição são atualizados no sistema.                                       |
+| **Requisitos não-funcionais relacionados** | E1-1 Facilidade de uso do sistema.                                                      |
+|                                   | E1-2 Garantia da integridade dos dados após a atualização.                               |
+
 
 
 
