@@ -3,5 +3,12 @@
 
 
 # 2 - Especificação dos casos de uso
+| Cao de Uso  | E1 - Adionar Aluno |
+| ------------- | ------------- |
+| Ator| Administrador, Aluno, Professor|
+| Prioridade  | Elevada  |
+| Risco| Reduzido|
+| Risco| Reduzido|
+| Risco| Reduzido|
 
 # 3 - Requisitos dos casos de uso
