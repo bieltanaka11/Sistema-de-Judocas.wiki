@@ -16,5 +16,19 @@
 | **Pós-condições**              | 1. O Sistema emite a carteira do filiado.        |
 | **Requisitos não-funcionais relacionados** | E1-1. Facilidade de uso.<br>E1-2. Confiabilidade.   |
 
+| **Caso de Uso**                | E2 - Localizar Aluno                              |
+|--------------------------------|---------------------------------------------------|
+| **Descrição**                  | Realiza a pesquisa de alunos já cadastrados no sistema. |
+| **Ator(es)**                   | Primário: Secretário                              |
+| **Prioridade**                 | Alta                                              |
+| **Risco**                      | Baixo                                             |
+| **Pré-condições / Suposições** | 1. Alunos já estão cadastrados no sistema.<br>2. O secretário conhece o aluno que será localizado e possui algumas informações sobre ele.<br>3. O sistema está inicializado e na tela principal. |
+| **Gatilho**                    | O Secretário precisa acessar informações de um aluno ou realizar atualizações no cadastro. |
+| **Fluxo de Eventos**           | 1. O Secretário escolhe a funcionalidade "Pesquisar Aluno" no sistema.<br>2. O Sistema apresenta a interface de busca de alunos.<br>3. O Secretário insere as informações que já conhece sobre o aluno no sistema.<br>4. O Secretário confirma a ação selecionando "Buscar".<br>5. O Sistema, com base nas informações fornecidas, apresenta uma lista de alunos correspondentes que podem ser aqueles que o Secretário deseja localizar. |
+| **Fluxo Alternativo**          | 4.a Nenhum aluno correspondente foi encontrado.<br>4.a.1 O Sistema notifica que nenhum aluno foi localizado com os critérios informados.<br>4.a.2 Retorna para o passo 2. |
+| **Pós-condições**              | O Sistema exibe os dados do aluno solicitado ou a lista de possíveis resultados. |
+| **Requisitos não-funcionais relacionados** | E1-1. Desempenho.                                |
+
+
 
 # 3 - Requisitos dos casos de uso
