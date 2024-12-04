@@ -43,9 +43,8 @@
 | **Requisitos não-funcionais relacionados** | E1-1. Facilidade de Uso<br>E1-2. Confiabilidade. |
 
 
-| **Campo**                      | **Descrição**                                                                                                                                     |
+| **Caso de Uso**                   |E4 - Cadastrar Professor                                                                                                                                   |
 |--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Caso de Uso**                | E4 - Cadastrar Professor|
 | **Descrição**                  | Registra um professor no sistema.                                                                                                                |
 | **Atores**                     | Administrador, Professor|
 | **Prioridade**                 | Alta                                                                                                                                             |
@@ -55,9 +54,23 @@
 | **Fluxo de Eventos**           | 1. O professor solicita seu registro.<br>2. O administrador seleciona a opção "Registrar professor" no sistema.<br>3. O sistema exibe a tela de cadastro de professor.<br>4. Caso o professor já esteja registrado no sistema como aluno:<br>&nbsp;&nbsp;&nbsp;4.1 O administrador seleciona a opção "Consultar Registro".<br>&nbsp;&nbsp;&nbsp;4.2 O sistema mostra a tela de busca de registros.<br>&nbsp;&nbsp;&nbsp;4.3 O administrador insere as informações conhecidas sobre o professor.<br>&nbsp;&nbsp;&nbsp;4.4 O administrador seleciona a opção "Pesquisar".<br>&nbsp;&nbsp;&nbsp;4.5 O sistema exibe uma lista de possíveis registros.<br>&nbsp;&nbsp;&nbsp;4.6 O administrador seleciona o registro correto.<br>5. Caso contrário:<br>&nbsp;&nbsp;&nbsp;5.1 O administrador insere os dados do professor no sistema.<br>&nbsp;&nbsp;&nbsp;5.2 O administrador especifica as entidades em que o professor ministra aulas.<br>&nbsp;&nbsp;&nbsp;5.3 O administrador seleciona a opção "Confirmar Cadastro".<br>&nbsp;&nbsp;&nbsp;5.4 O sistema confirma o registro e gera o número de identificação do professor. |
 | **Fluxo Alternativo**          | **4.a. O sistema não encontra registros:**<br>&nbsp;&nbsp;&nbsp;4.a.1 O sistema informa que nenhum registro foi encontrado.<br>&nbsp;&nbsp;&nbsp;4.a.2 Retorna ao passo 4.2.<br>**7.a. Dados inválidos fornecidos:**<br>&nbsp;&nbsp;&nbsp;7.a.1 O sistema alerta sobre os dados inválidos e solicita correção.<br>&nbsp;&nbsp;&nbsp;7.a.2 Retorna ao passo 3.<br>**7.b. Campos obrigatórios não preenchidos:**<br>&nbsp;&nbsp;&nbsp;7.b.1 O sistema avisa que campos obrigatórios não foram fornecidos.<br>&nbsp;&nbsp;&nbsp;7.b.2 Retorna ao passo 3. |
 | **Pós-condições**              | O professor está registrado no sistema com um número de identificação único.                                                                    |
-| **Requisitos Não-Funcionais**  | **E1-1**: Usabilidade<br>**E1-2**: Confiabilidade                                                                                               |
+| **Requisitos Não-Funcionais**  | **E1-1**: Usabilidade<br>**E1-2**: Confiabilidade                                                                                            |
 
 
+
+
+| **Caso de Uso**                       |E5 - Buscar Professor                                                                                           |
+|--------------------------------|----------------------------------------------------------------------------------------------------------|
+| **Descrição**                  | Pesquisa por professores cadastrados no sistema.                                                        |
+| **Atores**                     | Administrador                                                                             |
+| **Prioridade**                 | Alta                                                                                                    |
+| **Risco**                      | Baixo                                                                                                   |
+| **Pré-condições / Suposições** | 1. Já existem professores cadastrados no sistema.<br>2. O administrador já sabe qual professor vai buscar e algumas informações sobre ele.<br>3. O administrador está com o sistema iniciado na tela principal. |
+| **Trigger**                    | O administrador necessita dos dados de um professor; atualização de informações do professor.           |
+| **Fluxo de Eventos**           | 1. O administrador seleciona a opção "Pesquisar Professor" no sistema.<br>2. O sistema exibe a tela de busca de professores.<br>3. O administrador fornece ao sistema os dados que ele já sabe sobre o professor.<br>4. O administrador seleciona a opção "Buscar".<br>5. De acordo com os dados fornecidos pelo administrador, o sistema retorna uma lista de possíveis professores que o administrador estava procurando. |
+| **Fluxo Alternativo**          | **4.a. O sistema não encontra nenhum professor com os dados informados:**<br>4.a.1 O sistema informa que nenhum professor foi encontrado com os dados fornecidos.<br>4.a.2 Retorna para o passo 2. |
+| **Pós-condições**              | O administrador obteve os dados desejados sobre o professor ou confirmou que ele não está cadastrado.   |
+| **Requisitos Não-Funcionais**  | **E1-1**: Performance                                                                                   |
 
 
 
