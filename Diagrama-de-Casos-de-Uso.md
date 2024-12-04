@@ -42,6 +42,58 @@
 | **Pós-condições**              | O Sistema armazena as informações atualizadas do Aluno com sucesso. |
 | **Requisitos não-funcionais relacionados** | E1-1. Facilidade de Uso<br>E1-2. Confiabilidade. |
 
+| **Caso de Uso**                  | E9 – Atualizar Instituição                                                                 |
+|----------------------------------|-------------------------------------------------------------------------------------------|
+| **Descrição**                    | Permite a atualização dos dados de uma Instituição já registrada no sistema.              |
+| **Ator(es)**                     | Primário: Administrador                                                                   |
+| **Prioridade**                   | Alta                                                                                      |
+| **Risco**                        | Baixo                                                                                     |
+| **Pré-condições / Suposições**   | 1. O Administrador deve estar logado no sistema e com acesso à tela inicial.              |
+| **Trigger**                      | Notificação de mudanças ou necessidade de atualização dos dados da Instituição.           |
+
+### Fluxo de Eventos
+
+| Passo | Descrição                                                                                       |
+|-------|-------------------------------------------------------------------------------------------------|
+| 1     | O Administrador seleciona a opção “Atualizar Instituição” no sistema.                          |
+| 2     | O sistema apresenta a tela de atualização de instituições.                                     |
+| 3     | O Administrador insere o número de registro da Instituição que deseja atualizar.               |
+| 4     | O sistema exibe os dados atuais da Instituição.                                                |
+| 5     | O Administrador preenche os campos com os novos dados da Instituição.                          |
+| 6     | O Administrador confirma a atualização ao selecionar a opção “Salvar Alterações”.              |
+| 7     | O sistema valida as informações e confirma a atualização com uma mensagem de sucesso.          |
+
+### Fluxos Alternativos
+
+| Fluxo   | Descrição                                                                                              |
+|---------|-------------------------------------------------------------------------------------------------------|
+| **3.a** | **O Administrador não possui o número de registro da Instituição:**                                   |
+| 3.a.1   | O Administrador seleciona a opção “Procurar Instituição”.                                              |
+| 3.a.2   | O sistema apresenta a tela de busca.                                                                   |
+| 3.a.3   | O Administrador fornece informações conhecidas sobre a Instituição.                                    |
+| 3.a.4   | O Administrador seleciona a opção “Buscar”.                                                            |
+| 3.a.5   | O sistema retorna uma lista de Instituições correspondentes aos dados fornecidos.                      |
+| 3.a.6   | O Administrador escolhe a Instituição desejada para continuar a atualização.                           |
+| **6.a** | **Dados fornecidos são inválidos:**                                                                   |
+| 6.a.1   | O sistema informa que há dados inválidos e solicita correções.                                         |
+| 6.a.2   | Retorna ao passo 5 para que o Administrador corrija os dados.                                          |
+| **6.b** | **Dados obrigatórios não foram preenchidos:**                                                         |
+| 6.b.1   | O sistema informa que campos obrigatórios estão ausentes e solicita que sejam preenchidos.             |
+| 6.b.2   | Retorna ao passo 5 para que o Administrador forneça os dados necessários.                              |
+
+### Pós-condições
+
+| **Descrição**                    |
+|----------------------------------|
+| Os dados da Instituição são atualizados no sistema. |
+
+### Requisitos não-funcionais relacionados
+
+| Código  | Descrição                                                    |
+|---------|--------------------------------------------------------------|
+| E1-1    | Facilidade de uso do sistema.                                |
+| E1-2    | Garantia da integridade dos dados após a atualização.        |
+
 
 
 
