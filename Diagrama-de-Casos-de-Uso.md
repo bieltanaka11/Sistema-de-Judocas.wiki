@@ -71,9 +71,8 @@
 | **Fluxo Alternativo**    | 4.a. Nenhum professor é encontrado com as informações fornecidas:<br>4.a.1 O sistema notifica que nenhum resultado foi encontrado.<br>4.a.2 Retorna para o passo 2 para ajustar a pesquisa. |
 | **Pós-condições**        | O administrador localiza as informações desejadas sobre o professor ou verifica que ele não está registrado. |
 | **Requisitos Não-Funcionais** | E1-1: Desempenho                                                                    |
-                                                                            |
+                                            
 
-## E9 – Atualizar Instituição
 
 | **Caso de Uso**                  | E9 – Atualizar Instituição                                                                 |
 |-----------------------------------|-------------------------------------------------------------------------------------------|
@@ -111,3 +110,17 @@
 
 
 # 3 - Requisitos dos casos de uso
+
+
+
+| **Nome do Caso de Uso**           | **Prioridade** | **Nº** | **Descrição**                                                                 |
+|-----------------------------------|----------------|--------|-------------------------------------------------------------------------------|
+| Cadastrar Aluno                     | E              | 1      | Este caso de uso permite ao Administrador registrar um novo aluno no sistema. |
+| Atualizar Aluno          | E              | 2      | Este caso de uso permite ao Administrador modificar os dados de um aluno.     |
+| Buscar Aluno                   | E              | 4      | Este caso de uso permite ao Administrador buscar informações de um aluno pelo seu número de registro. |
+| Cadastrar Professor                 | E              | 5      | Este caso de uso permite ao Administrador registrar um novo professor no sistema. |
+| Atualizar Professor      | E              | 6      | Este caso de uso permite ao Administrador modificar os dados de um professor. |
+| Buscar Professor               | E              | 8      | Este caso de uso permite ao Administrador buscar informações de um professor pelo seu número de registro. |
+| Adicionar instituição | E              | 9      | Este caso de uso permite ao Administrador registrar uma nova entidade no sistema. |
+| Atualizar instituição       | E              | 10     | Este caso de uso permite ao Administrador modificar os dados de uma entidade. |
+| Buscar instituição| E              | 12     | Este caso de uso permite ao Administrador buscar informações de uma entidade a partir de seu CNPJ. |
