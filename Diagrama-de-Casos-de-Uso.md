@@ -9,8 +9,8 @@
 | Prioridade  | Elevada  |
 | Risco| Reduzido|
 | Pré-condições / Suposições| 1. O Administrador está utilizando o sistema na tela inicial.
-2. O pagamento da taxa de filiação já foi efetuado.|
-| Risco| Reduzido|
+||2. O pagamento da taxa de filiação já foi efetuado.|
+| Gatilho| O Estudante ou Professor solicita ao secretário o cadastro de filiação do Aluno na Federação.|
 | Risco| Reduzido|
 | Risco| Reduzido|
 | Risco| Reduzido|
