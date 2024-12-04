@@ -71,8 +71,65 @@
 | **Fluxo Alternativo**    | 4.a. Nenhum professor é encontrado com as informações fornecidas:<br>4.a.1 O sistema notifica que nenhum resultado foi encontrado.<br>4.a.2 Retorna para o passo 2 para ajustar a pesquisa. |
 | **Pós-condições**        | O administrador localiza as informações desejadas sobre o professor ou verifica que ele não está registrado. |
 | **Requisitos Não-Funcionais** | E1-1: Desempenho                                                                    |
+
+| **Caso de Uso**                  | E6 – Atualizar Professor                                                                |
+|----------------------------------|----------------------------------------------------------------------------------------|
+| **Descrição**                    | Atualiza os dados pessoais de um professor previamente cadastrado no sistema.          |
+| **Ator(es)**                     | Primário: Secretário                                                                    |
+|                                  | Secundário: Professor                                                                   |
+| **Prioridade**                   | Alta                                                                                   |
+| **Risco**                        | Baixo                                                                                   |
+| **Pré-condições / Suposições**   | 1. O Secretário sabe o número de registro do Professor ou outras informações para localizá-lo no sistema. |
+|                                  | 2. O Secretário está com o sistema iniciado na tela principal.                         |
+| **Trigger**                      | Mudanças nos dados pessoais do Professor são notificadas ao Secretário pelo próprio Professor. |
+| **Fluxo de Eventos**            | 1. O Secretário seleciona a opção “Atualizar Professor” no sistema.                     |
+|                                  | 2. O Sistema exibe a tela de atualização de professores.                               |
+|                                  | 3. O Secretário fornece ao sistema o número de registro do Professor a ser atualizado. |
+|                                  | 4. O Sistema exibe os dados do Professor a ser atualizado.                             |
+|                                  | 5. O Secretário fornece os novos dados do Professor.                                   |
+|                                  | 6. O Secretário seleciona a opção “Atualizar Dados”.                                    |
+|                                  | 7. O Sistema confirma a atualização dos dados do Professor.                            |
+| **Fluxos Alternativos**          | **3.a** O Secretário não sabe o número de registro do Professor:                         |
+|                                  | 3.a.1 O Secretário seleciona a opção “Procurar Professor”.                             |
+|                                  | 3.a.2 O Sistema mostra a tela de busca de professores.                                  |
+|                                  | 3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o Professor.      |
+|                                  | 3.a.4 O Secretário seleciona a opção “Buscar”.                                          |
+|                                  | 3.a.5 De acordo com os dados fornecidos, o sistema retorna uma lista de possíveis professores. |
+|                                  | 3.a.6 O Secretário seleciona o Professor desejado.                                      |
+|                                  | **6.a** Dados inválidos foram fornecidos:                                               |
+|                                  | 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. |
+|                                  | 6.a.2 Retorna ao passo 3 para que o Secretário corrija os dados.                        |
+|                                  | **6.b** Dados obrigatórios não foram fornecidos:                                         |
+|                                  | 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que sejam fornecidos. |
+|                                  | 6.b.2 Retorna ao passo 3 para que o Secretário forneça os dados obrigatórios.          |
+| **Pós-condições**                | Os dados do Professor são atualizados no sistema com sucesso.                          |
+| **Requisitos não-funcionais relacionados** | E1-1 Usabilidade: O sistema deve ser fácil de usar.                                   |
+|                                  | E1-2 Confiabilidade: O sistema deve garantir a integridade dos dados atualizados.      |
+
                                             
-# E8 – Buscar Instituição
+| **Caso de Uso**                  | E7 – Adicionar Instituição                                                                  |
+|----------------------------------|--------------------------------------------------------------------------------------------|
+| **Descrição**                    | Registra uma Instituição no sistema.                                                        |
+| **Ator(es)**                     | Primário: Administrador                                                                    |
+| **Prioridade**                   | Alta                                                                                       |
+| **Risco**                        | Baixo                                                                                       |
+| **Pré-condições / Suposições**   | 1. O Administrador está com o sistema iniciado na tela principal.                           |
+| **Trigger**                      | Uma nova Instituição oferece prática de Judô.                                              |
+| **Fluxo de Eventos**            | 1. O Professor informa que ministra aulas em uma Instituição que ainda não está cadastrada no sistema e fornece os dados sobre a Instituição. |
+|                                  | 2. O Administrador seleciona a opção “Cadastrar Instituição” no sistema.                    |
+|                                  | 3. O sistema exibe a tela de cadastro de Instituições.                                      |
+|                                  | 4. O Administrador insere os dados da Instituição no sistema.                               |
+|                                  | 5. O Administrador seleciona a opção “Confirmar Cadastro”.                                  |
+|                                  | 6. O sistema confirma o cadastro da Instituição.                                            |
+| **Fluxos Alternativos**          | **5.a** Dados inválidos foram fornecidos:                                                   |
+|                                  | 5.a.1 O sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos. |
+|                                  | 5.a.2 Retorna ao passo 3 para que o Administrador corrija os dados.                         |
+|                                  | **5.b** Dados obrigatórios não foram fornecidos:                                             |
+|                                  | 5.b.1 O sistema informa que dados obrigatórios não foram fornecidos e solicita que sejam fornecidos. |
+|                                  | 5.b.2 Retorna ao passo 3 para que o Administrador forneça os dados obrigatórios.            |
+| **Pós-condições**                | A Instituição é registrada no sistema com sucesso.                                          |
+| **Requisitos não-funcionais relacionados** | E1-1 Usabilidade: o sistema deve ser intuitivo e fácil de usar.                             |
+|                                  | E1-2 Confiabilidade: o sistema deve garantir a integridade dos dados cadastrados.          |
 
 | **Caso de Uso**                     | E8 – Buscar Instituição                                                                                              |
 |--------------------------------|----------------------------------------------------------------------------------------------------------|
