@@ -72,6 +72,20 @@
 | **Pós-condições**        | O administrador localiza as informações desejadas sobre o professor ou verifica que ele não está registrado. |
 | **Requisitos Não-Funcionais** | E1-1: Desempenho                                                                    |
                                             
+# E8 – Buscar Instituição
+
+| **Caso de Uso**                     | E8 – Buscar Instituição                                                                                              |
+|--------------------------------|----------------------------------------------------------------------------------------------------------|
+| **Descrição**                  | Pesquisa por Instituições cadastradas no sistema.                                                        |
+| **Ator(es)**                   | **Primário**: Administrador                                                                             |
+| **Prioridade**                 | Alta                                                                                                    |
+| **Risco**                      | Baixo                                                                                                   |
+| **Pré-condições / Suposições** | 1. Já existem Instituições cadastradas no sistema.<br>2. O Administrador já sabe algumas informações sobre a Instituição que deseja buscar.<br>3. O Administrador está com o sistema iniciado na tela principal. |
+| **Trigger**                    | O Administrador necessita dos dados de uma Instituição ou deseja atualizá-los.                         |
+| **Fluxo de Eventos**           | 1. O Administrador seleciona a opção “Pesquisar Instituições” no sistema.<br>2. O sistema exibe a tela de busca de Instituições.<br>3. O Administrador fornece ao sistema os dados que já conhece sobre a Instituição.<br>4. O Administrador seleciona a opção “Buscar”.<br>5. De acordo com os dados fornecidos, o sistema retorna uma lista de possíveis Instituições. |
+| **Fluxos Alternativos**        | **4.a. O Sistema não encontrou nenhuma Instituição com os dados informados:**<br>4.a.1 O Sistema informa que nenhuma Instituição foi encontrada com os dados fornecidos.<br>4.a.2 Retorna ao passo 2 para que o Administrador insira novos critérios de busca. |
+| **Pós-condições**              | O Administrador localiza os dados da Instituição desejada no sistema.                                    |
+| **Requisitos Não-Funcionais**  | **E1-1**: Performance: o sistema deve apresentar resultados em tempo hábil.                              |
 
 
 | **Caso de Uso**                  | E9 – Atualizar Instituição                                                                 |
