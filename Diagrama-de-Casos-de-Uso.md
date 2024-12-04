@@ -3,7 +3,7 @@
 
 
 # 2 - Especificação dos casos de uso
-| **Caso de Uso**                | E1 - Atualizar Aluno                              |
+| **Caso de Uso**                | E1 - Adicionar Aluno                              |
 |--------------------------------|---------------------------------------------------|
 | **Descrição**                  | Armazena os dados de um aluno no sistema.         |
 | **Ator(es)**                   |Administrador, Estudante, Professor |
