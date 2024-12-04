@@ -42,57 +42,21 @@
 | **Pós-condições**              | O Sistema armazena as informações atualizadas do Aluno com sucesso. |
 | **Requisitos não-funcionais relacionados** | E1-1. Facilidade de Uso<br>E1-2. Confiabilidade. |
 
-| **Caso de Uso**                  | E9 – Atualizar Instituição                                                                 |
-|----------------------------------|-------------------------------------------------------------------------------------------|
-| **Descrição**                    | Permite a atualização dos dados de uma Instituição já registrada no sistema.              |
-| **Ator(es)**                     | Primário: Administrador                                                                   |
-| **Prioridade**                   | Alta                                                                                      |
-| **Risco**                        | Baixo                                                                                     |
-| **Pré-condições / Suposições**   | 1. O Administrador deve estar logado no sistema e com acesso à tela inicial.              |
-| **Trigger**                      | Notificação de mudanças ou necessidade de atualização dos dados da Instituição.           |
+# E4 - Cadastrar Instrutor
 
-### Fluxo de Eventos
-
-| Passo | Descrição                                                                                       |
-|-------|-------------------------------------------------------------------------------------------------|
-| 1     | O Administrador seleciona a opção “Atualizar Instituição” no sistema.                          |
-| 2     | O sistema apresenta a tela de atualização de instituições.                                     |
-| 3     | O Administrador insere o número de registro da Instituição que deseja atualizar.               |
-| 4     | O sistema exibe os dados atuais da Instituição.                                                |
-| 5     | O Administrador preenche os campos com os novos dados da Instituição.                          |
-| 6     | O Administrador confirma a atualização ao selecionar a opção “Salvar Alterações”.              |
-| 7     | O sistema valida as informações e confirma a atualização com uma mensagem de sucesso.          |
-
-### Fluxos Alternativos
-
-| Fluxo   | Descrição                                                                                              |
-|---------|-------------------------------------------------------------------------------------------------------|
-| **3.a** | **O Administrador não possui o número de registro da Instituição:**                                   |
-| 3.a.1   | O Administrador seleciona a opção “Procurar Instituição”.                                              |
-| 3.a.2   | O sistema apresenta a tela de busca.                                                                   |
-| 3.a.3   | O Administrador fornece informações conhecidas sobre a Instituição.                                    |
-| 3.a.4   | O Administrador seleciona a opção “Buscar”.                                                            |
-| 3.a.5   | O sistema retorna uma lista de Instituições correspondentes aos dados fornecidos.                      |
-| 3.a.6   | O Administrador escolhe a Instituição desejada para continuar a atualização.                           |
-| **6.a** | **Dados fornecidos são inválidos:**                                                                   |
-| 6.a.1   | O sistema informa que há dados inválidos e solicita correções.                                         |
-| 6.a.2   | Retorna ao passo 5 para que o Administrador corrija os dados.                                          |
-| **6.b** | **Dados obrigatórios não foram preenchidos:**                                                         |
-| 6.b.1   | O sistema informa que campos obrigatórios estão ausentes e solicita que sejam preenchidos.             |
-| 6.b.2   | Retorna ao passo 5 para que o Administrador forneça os dados necessários.                              |
-
-### Pós-condições
-
-| **Descrição**                    |
-|----------------------------------|
-| Os dados da Instituição são atualizados no sistema. |
-
-### Requisitos não-funcionais relacionados
-
-| Código  | Descrição                                                    |
-|---------|--------------------------------------------------------------|
-| E1-1    | Facilidade de uso do sistema.                                |
-| E1-2    | Garantia da integridade dos dados após a atualização.        |
+| **Campo**                      | **Descrição**                                                                                                                                     |
+|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Caso de Uso**                | E4 - Cadastrar Instrutor                                                                                                                         |
+| **Descrição**                  | Registra um instrutor no sistema.                                                                                                                |
+| **Atores**                     | **Principal**: Administrador<br>**Secundário**: Instrutor                                                                                        |
+| **Prioridade**                 | Alta                                                                                                                                             |
+| **Risco**                      | Baixo                                                                                                                                            |
+| **Pré-condições / Suposições** | 1. O administrador está com o sistema iniciado na tela principal.<br>2. O instrutor foi autorizado pela Federação para ministrar aulas de judô. |
+| **Trigger**                    | O instrutor solicita ao administrador seu registro.                                                                                              |
+| **Fluxo de Eventos**           | 1. O instrutor solicita seu registro.<br>2. O administrador seleciona a opção "Registrar Instrutor" no sistema.<br>3. O sistema exibe a tela de cadastro de instrutores.<br>4. Caso o instrutor já esteja registrado no sistema como aluno:<br>&nbsp;&nbsp;&nbsp;4.1 O administrador seleciona a opção "Consultar Registro".<br>&nbsp;&nbsp;&nbsp;4.2 O sistema mostra a tela de busca de registros.<br>&nbsp;&nbsp;&nbsp;4.3 O administrador insere as informações conhecidas sobre o instrutor.<br>&nbsp;&nbsp;&nbsp;4.4 O administrador seleciona a opção "Pesquisar".<br>&nbsp;&nbsp;&nbsp;4.5 O sistema exibe uma lista de possíveis registros.<br>&nbsp;&nbsp;&nbsp;4.6 O administrador seleciona o registro correto.<br>5. Caso contrário:<br>&nbsp;&nbsp;&nbsp;5.1 O administrador insere os dados do instrutor no sistema.<br>&nbsp;&nbsp;&nbsp;5.2 O administrador especifica as entidades em que o instrutor ministra aulas.<br>&nbsp;&nbsp;&nbsp;5.3 O administrador seleciona a opção "Confirmar Cadastro".<br>&nbsp;&nbsp;&nbsp;5.4 O sistema confirma o registro e gera o número de identificação do instrutor. |
+| **Fluxo Alternativo**          | **4.a. O sistema não encontra registros:**<br>&nbsp;&nbsp;&nbsp;4.a.1 O sistema informa que nenhum registro foi encontrado.<br>&nbsp;&nbsp;&nbsp;4.a.2 Retorna ao passo 4.2.<br>**7.a. Dados inválidos fornecidos:**<br>&nbsp;&nbsp;&nbsp;7.a.1 O sistema alerta sobre os dados inválidos e solicita correção.<br>&nbsp;&nbsp;&nbsp;7.a.2 Retorna ao passo 3.<br>**7.b. Campos obrigatórios não preenchidos:**<br>&nbsp;&nbsp;&nbsp;7.b.1 O sistema avisa que campos obrigatórios não foram fornecidos.<br>&nbsp;&nbsp;&nbsp;7.b.2 Retorna ao passo 3. |
+| **Pós-condições**              | O instrutor está registrado no sistema com um número de identificação único.                                                                    |
+| **Requisitos Não-Funcionais**  | **E1-1**: Usabilidade<br>**E1-2**: Confiabilidade                                                                                               |
 
 
 
