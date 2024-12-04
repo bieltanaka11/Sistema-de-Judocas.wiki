@@ -120,7 +120,44 @@
 | Buscar Aluno                   | E              | 4      | Este caso de uso permite ao Administrador buscar informações de um aluno pelo seu número de registro. |
 | Cadastrar Professor                 | E              | 5      | Este caso de uso permite ao Administrador registrar um novo professor no sistema. |
 | Atualizar Professor      | E              | 6      | Este caso de uso permite ao Administrador modificar os dados de um professor. |
-| Buscar Professor               | E              | 8      | Este caso de uso permite ao Administrador buscar informações de um professor pelo seu número de registro. |
-| Adicionar instituição | E              | 9      | Este caso de uso permite ao Administrador registrar uma nova entidade no sistema. |
-| Atualizar instituição       | E              | 10     | Este caso de uso permite ao Administrador modificar os dados de uma entidade. |
-| Buscar instituição| E              | 12     | Este caso de uso permite ao Administrador buscar informações de uma entidade a partir de seu CNPJ. |
+| Buscar Professor               | E              | 7     | Este caso de uso permite ao Administrador buscar informações de um professor pelo seu número de registro. |
+| Adicionar instituição | E              | 8     | Este caso de uso permite ao Administrador registrar uma nova entidade no sistema. |
+| Atualizar instituição       | E              | 9    | Este caso de uso permite ao Administrador modificar os dados de uma entidade. |
+| Buscar instituição| E              | 10    | Este caso de uso permite ao Administrador buscar informações de uma entidade a partir de seu CNPJ. |
+
+## Aplicações
+
+| **Nome da Aplicação** | **Descrição / Casos de Uso**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------------------|
+| FPIJ-App              | Aplicativo de desktop destinado ao gerenciamento de operações de registro, atualização, consulta e remoção de Filiação e Entidades. / Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10. |
+
+
+
+## Requisitos Detalhados de Casos de Uso
+
+| **Cód. do Requisito** | **Descrição**                                                                 |
+|-----------------------|-------------------------------------------------------------------------------|
+| E1-1                  | O Sistema deve permitir ao Administrador inserir alunos a partir de dados cadastrais fornecidos por eles. |
+| E1-2                  | O Sistema deve permitir ao Administrador selecionar, em listas suspensas, um professor e uma entidade associados ao aluno. |
+| E1-3                  | No momento do cadastro, o sistema deve gerar o número de registro do aluno na federação. |
+| E1-4                  | Após o cadastro de um novo aluno, o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E2-1                  | O Sistema deve permitir ao Administrador atualizar os dados de alunos cadastrados no sistema. |
+| E2-2                  | O Sistema deve obter os dados de alunos através de busca (Requisito E3). |
+| E3-1                  | O Sistema deve permitir ao Administrador buscar dados de alunos a partir de seu número de registro na federação ou através de seu nome. |
+| E3-2                  | O Sistema deve retornar uma lista com todos os alunos cadastrados, caso os campos de número de registro e nome do aluno estejam vazios. |
+| E4-1                  | O Sistema deve permitir ao Administrador inserir professores a partir de dados cadastrais fornecidos por eles. |
+| E4-2                  | Caso o professor já esteja cadastrado como aluno, o Sistema deve buscar os dados deste aluno e preencher o formulário de cadastro do professor. |
+| E4-3                  | O Sistema deve permitir ao Administrador adicionar entidades relacionadas a este professor (as entidades devem ser previamente cadastradas – Requisito E-7). |
+| E4-4                  | No momento do cadastro, o sistema deve gerar o número de registro do professor na federação. |
+| E4-5                  | Após o cadastro de um novo professor, o Sistema deve emitir a carteira de filiado deste (Requisito E-11). |
+| E5-1                  | O Sistema deve permitir ao Administrador atualizar os dados de professores cadastrados no sistema. |
+| E5-2                  | O Sistema deve obter os dados de professores através de busca (Requisito E6). |
+| E6-1                  | O Sistema deve permitir ao Administrador buscar dados de professores a partir de seu número de registro na federação ou através de seu nome. |
+| E6-2                  | O Sistema deve retornar uma lista com todos os professores cadastrados, caso os campos de número de registro e nome do professor estejam vazios. |
+| E7-1                  | O Sistema deve permitir ao Administrador inserir entidades que serão mostradas nas telas de alunos e professores (Requisitos E1 e E4). |
+| E8-1                  | O Sistema deve permitir ao Administrador atualizar os dados de entidades cadastradas no sistema. |
+| E8-2                  | O Sistema deve obter os dados de entidades através de busca (Requisito E9). |
+| E9-1                  | O Sistema deve permitir ao Administrador buscar dados de entidades através do nome da entidade. |
+| E9-2                  | Caso o Administrador não forneça um nome no campo de busca, o Sistema deve retornar todas as entidades cadastradas. |
+| E10-1                 | O Sistema deve permitir ao Administrador visualizar e imprimir relatórios de alunos, professores e entidades cadastrados no sistema. |
+
